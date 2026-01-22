@@ -18,7 +18,7 @@ export default function HeroHome() {
                 data-aos="fade-up"
                 data-aos-delay={200}
               >
-                Desarrollador Full Stack basado en Santiago, Chile. Especializado en el diseño y desarrollo de soluciones web modernas y aplicaciones móviles eficientes.
+                Desarrollador Full Stack residente en Santiago, Chile. Especializado en el diseño y desarrollo de soluciones web modernas y aplicaciones móviles eficientes.
               </p>
               <div className="mx-auto max-w-xs sm:flex sm:max-w-none sm:justify-center">
                 
